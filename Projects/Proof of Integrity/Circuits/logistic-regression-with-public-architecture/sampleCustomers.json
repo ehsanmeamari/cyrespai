@@ -1,0 +1,100 @@
+[
+  {
+    "customer": 1,
+    "features": [
+      -429, -386, -434, -735, -465, -942, 0, 0, 1000, 0, 0, 0, 0, 0, 0, 1000,
+      1000, 0
+    ],
+    "Credit_Score": 733,
+    "Score_Category": "Super_Prime"
+  },
+  {
+    "customer": 2,
+    "features": [
+      525, 2099, -189, 2208, -465, -193, 0, 0, 1000, 0, 0, 0, 1000, 0, 0, 0,
+      1000, 0
+    ],
+    "Credit_Score": 735,
+    "Score_Category": "Super_Prime"
+  },
+  {
+    "customer": 3,
+    "features": [
+      -270, 914, 1280, -576, -1123, -942, 1000, 0, 0, 0, 0, 0, 0, 0, 1000, 0,
+      1000, 0
+    ],
+    "Credit_Score": 706,
+    "Score_Category": "Prime"
+  },
+  {
+    "customer": 4,
+    "features": [
+      -747, 843, 546, 60, -841, -692, 1000, 0, 0, 0, 0, 1000, 0, 0, 0, 0, 1000,
+      0
+    ],
+    "Credit_Score": 708,
+    "Score_Category": "Prime"
+  },
+  {
+    "customer": 5,
+    "features": [
+      -111, -267, -679, 60, 287, 806, 1000, 0, 0, 0, 0, 0, 0, 1000, 0, 0, 1000,
+      0
+    ],
+    "Credit_Score": 648,
+    "Score_Category": "Near_Prime"
+  },
+  {
+    "customer": 6,
+    "features": [
+      -906, -150, 56, 378, 381, -942, 0, 0, 0, 1000, 0, 1000, 0, 0, 0, 0, 1000,
+      0
+    ],
+    "Credit_Score": 644,
+    "Score_Category": "Near_Prime"
+  },
+  {
+    "customer": 7,
+    "features": [
+      -747, 246, 546, 856, 99, -942, 0, 0, 0, 1000, 0, 0, 1000, 0, 0, 0, 0, 1000
+    ],
+    "Credit_Score": 601,
+    "Score_Category": "Subprime"
+  },
+  {
+    "customer": 8,
+    "features": [
+      -1065, -589, 56, -258, 1039, -942, 0, 0, 0, 1000, 1000, 0, 0, 0, 0, 0,
+      1000, 0
+    ],
+    "Credit_Score": 592,
+    "Score_Category": "Subprime"
+  },
+  {
+    "customer": 9,
+    "features": [
+      1160, -770, 301, -385, 2355, 556, 0, 0, 0, 1000, 0, 0, 0, 0, 0, 1000, 0,
+      1000
+    ],
+    "Credit_Score": 541,
+    "Score_Category": "Deep_Subprime"
+  },
+  {
+    "customer": 10,
+    "features": [
+      -111, -853, -679, -735, 2355, 1056, 0, 0, 0, 1000, 0, 0, 0, 1000, 0, 0,
+      1000, 0
+    ],
+    "Credit_Score": 544,
+    "Score_Category": "Deep_Subprime"
+  },
+  {
+    "customer": 11,
+    "features": [
+      30000, 85000000, 5000, 10000000, 120, 10000, 1000, 0, 0, 0, 0, 1000, 0, 0,
+      0, 0, 1000, 0
+    ],
+    "Credit_Score": 874,
+    "Score_Category": "No"
+  }
+]

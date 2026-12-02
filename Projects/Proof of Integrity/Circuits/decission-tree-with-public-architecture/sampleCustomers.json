@@ -1,0 +1,182 @@
+[
+  {
+    "Customer": 1,
+    "features": [
+      -371,
+      -790,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1000,
+      0,
+      0
+    ],
+    "PD": 0.033841663029244871,
+    "Credit_Score": 670,
+    "Score_Category": "Prime"
+  },
+  {
+    "Customer": 2,
+    "features": [
+      1227,
+      -255,
+      0,
+      1000,
+      0,
+      0,
+      1000,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.03561892571648774,
+    "Credit_Score": 668,
+    "Score_Category": "Prime"
+  },
+  {
+    "Customer": 3,
+    "features": [
+      -371,
+      -445,
+      0,
+      1000,
+      0,
+      0,
+      0,
+      0,
+      1000,
+      0
+    ],
+    "PD": 0.09919752306918925,
+    "Credit_Score": 637,
+    "Score_Category": "Near_Prime"
+  },
+  {
+    "Customer": 4,
+    "features": [
+      851,
+      451,
+      0,
+      1000,
+      1000,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.29200703314150667,
+    "Credit_Score": 598,
+    "Score_Category": "Subprime"
+  },
+  {
+    "Customer": 5,
+    "features": [
+      3201,
+      -303,
+      1000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.9976558547079208,
+    "Credit_Score": 300,
+    "Score_Category": "Deep_Subprime"
+  },
+  {
+    "Customer": 6,
+    "features": [
+      -371,
+      -740,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1000,
+      0,
+      0
+    ],
+    "PD": 0.03384166302924487,
+    "Credit_Score": 670,
+    "Score_Category": "Prime"
+  },
+  {
+    "Customer": 7,
+    "features": [
+      -935,
+      -288,
+      0,
+      1000,
+      0,
+      0,
+      1000,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.03561892571648774,
+    "Credit_Score": 668,
+    "Score_Category": "Prime"
+  },
+  {
+    "Customer": 8,
+    "features": [
+      -1500,
+      58,
+      0,
+      1000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.09919752306918925,
+    "Credit_Score": 637,
+    "Score_Category": "Near_Prime"
+  },
+  {
+    "Customer": 9,
+    "features": [
+      5,
+      89,
+      0,
+      1000,
+      1000,
+      0,
+      1000,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.29200703314150667,
+    "Credit_Score": 598,
+    "Score_Category": "Subprime"
+  },
+  {
+    "Customer": 10,
+    "features": [
+      1321,
+      -533,
+      1000,
+      0,
+      1000,
+      0,
+      1000,
+      0,
+      0,
+      0
+    ],
+    "PD": 0.9976558547079208,
+    "Credit_Score": 300,
+    "Score_Category": "Deep_Subprime"
+  }
+]
