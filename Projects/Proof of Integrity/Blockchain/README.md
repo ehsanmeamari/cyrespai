@@ -42,8 +42,8 @@ The included Solidity verifier and test proof share a development proving key. R
 
 Install dependencies with `npm ci`. In your local `.env`, set `MAINNET_RPC_URL`
 to an Ethereum mainnet RPC endpoint and `MAINNET_PRIVATE_KEY` to the signing key
-of a wallet funded with ETH for gas. This wallet receives the owner, admin, and
-admin2 roles. Keep the signing key private.
+of a wallet funded with ETH for gas. This wallet receives the owner, `verifyKeyAdmin`, and
+`hashAdmin` roles. Keep the signing key private.
 
 ```sh
 npm run check:rpc:mainnet
@@ -71,15 +71,15 @@ source on Etherscan. Set `SEPOLIA_RPC_URL`, `SEPOLIA_PRIVATE_KEY`, and `ETHERSCA
 in `.env`. The deployer saves the address in `deployments/sepolia/AllZKParamsRegistry.json`
 and waits for five confirmations before verification. To retry verification using
 the saved address, run `npm run deploy:registry -- --verify-only`. Upload scripts use the saved Sepolia deployment address by default.
-Set `REGISTRY_ADDRESS` in `.env` to override it. The deployer initially holds the owner, admin, and admin2 roles.
-The owner can call `setAdmin(address)` to replace the verification key writer or
+Set `REGISTRY_ADDRESS` in `.env` to override it. The deployer initially holds the owner, `verifyKeyAdmin`, and `hashAdmin` roles.
+The owner can call `setVerifyKeyAdmin(address)` to replace the verification key writer or
 `transferOwnership(address)` to hand over role management. Ownership transfer
-preserves both admin assignments. The owner can call `setAdmin2(address)` to
-assign the input hash writer. Only admin2 can call `storeCommittedRegressionInputHash(bytes32)`
+preserves both role assignments. The owner can call `setHashAdmin(address)` to
+assign the input hash writer. Only `hashAdmin` can call `storeCommittedRegressionInputHash(bytes32)`
 and `storeCommittedDecisionTreeInputHash(bytes32)`. Anyone can read the latest values
 with `committedRegressionInputHash()` and `committedDecisionTreeInputHash()`.
 
-Run the relevant script with the current admin's signing key in `SEPOLIA_PRIVATE_KEY`.
+Run the relevant script with the signing key for the current `verifyKeyAdmin` in `SEPOLIA_PRIVATE_KEY`.
 Each script submits its model's complete key and checks every coordinate at the
 confirmation block. Rerunning a script replaces that model's entry.
 
@@ -93,7 +93,7 @@ node --env-file=.env scripts/storeCommittedDecisionTreeKey.js
 Anyone can call `getKey(model)` using model IDs 0 through 3 in the order above.
 A lookup before the model's first upload reverts with `Key not registered`.
 
-To upload a committed model's input hash, use the current admin2 wallet in
+To upload a committed model's input hash, use the current `hashAdmin` wallet in
 `SEPOLIA_PRIVATE_KEY`. Each script uses its built-in model hash by default. To override it,
 pass a 0x-prefixed, 32-byte hexadecimal argument. Each script reads back its model's hash at the confirmation block.
 

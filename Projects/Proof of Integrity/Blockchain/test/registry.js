@@ -16,21 +16,21 @@ describe("AllZKParamsRegistry", function () {
     const provider = new BrowserProvider(network.provider);
     provider.pollingInterval = 20;
     const owner = await provider.getSigner(0);
-    const admin = await provider.getSigner(1);
+    const verifyKeyAdmin = await provider.getSigner(1);
     const reader = await provider.getSigner(2);
     const { abi, bytecode } = await artifacts.readArtifact("AllZKParamsRegistry");
     const registry = await new ContractFactory(abi, bytecode, owner).deploy();
     await registry.waitForDeployment();
     assert.equal(await registry.owner(), owner.address);
-    assert.equal(await registry.admin(), owner.address);
+    assert.equal(await registry.verifyKeyAdmin(), owner.address);
     await assert.rejects(registry.getKey(0), /Key not registered/);
     await uploadKey(registry, entries[0]);
-    await assert.rejects(registry.setAdmin(ZeroAddress), /Zero admin/);
-    await (await registry.setAdmin(admin.address)).wait();
-    const writer = registry.connect(admin);
-    await assert.rejects(writer.setAdmin(reader.address), /Owner required/);
+    await assert.rejects(registry.setVerifyKeyAdmin(ZeroAddress), /Zero verifyKeyAdmin/);
+    await (await registry.setVerifyKeyAdmin(verifyKeyAdmin.address)).wait();
+    const writer = registry.connect(verifyKeyAdmin);
+    await assert.rejects(writer.setVerifyKeyAdmin(reader.address), /Owner required/);
     for (const entry of entries) {
-      await assert.rejects(registry[entry.method](entry.key), /Admin required/);
+      await assert.rejects(registry[entry.method](entry.key), /VerifyKeyAdmin required/);
       await uploadKey(writer, entry);
     }
     const original = entries[0].key;
@@ -47,15 +47,15 @@ describe("AllZKParamsRegistry", function () {
     }
     await assert.rejects(writer.transferOwnership(reader.address), /Owner required/);
     await (await registry.transferOwnership(reader.address)).wait();
-    await assert.rejects(registry.setAdmin(owner.address), /Owner required/);
-    await (await publicReader.setAdmin(owner.address)).wait();
-    assert.equal(await registry.admin(), owner.address);
+    await assert.rejects(registry.setVerifyKeyAdmin(owner.address), /Owner required/);
+    await (await publicReader.setVerifyKeyAdmin(owner.address)).wait();
+    assert.equal(await registry.verifyKeyAdmin(), owner.address);
   });
 
   it("assigns hash writes independently and replaces each model's hash", async function () {
     const provider = new BrowserProvider(network.provider);
     const owner = await provider.getSigner(0);
-    const keyAdmin = await provider.getSigner(1);
+    const verifyKeyAdmin = await provider.getSigner(1);
     const hashAdmin = await provider.getSigner(2);
     const { abi, bytecode } = await artifacts.readArtifact("AllZKParamsRegistry");
     const registry = await new ContractFactory(abi, bytecode, owner).deploy();
@@ -64,20 +64,20 @@ describe("AllZKParamsRegistry", function () {
     const regression = id("regression input");
     const tree = id("decision tree input");
     const replacement = id("updated regression input");
-    assert.equal(await registry.admin2(), owner.address);
-    await (await registry.setAdmin(keyAdmin.address)).wait();
+    assert.equal(await registry.hashAdmin(), owner.address);
+    await (await registry.setVerifyKeyAdmin(verifyKeyAdmin.address)).wait();
     await (await registry.storeCommittedRegressionInputHash(regression)).wait();
-    await assert.rejects(registry.connect(keyAdmin).setAdmin2(hashAdmin.address), /Owner required/);
-    await assert.rejects(registry.setAdmin2(ZeroAddress), /Zero admin2/);
-    await (await registry.setAdmin2(hashAdmin.address)).wait();
-    assert.equal(await registry.admin(), keyAdmin.address);
-    for (const caller of [owner, keyAdmin]) {
+    await assert.rejects(registry.connect(verifyKeyAdmin).setHashAdmin(hashAdmin.address), /Owner required/);
+    await assert.rejects(registry.setHashAdmin(ZeroAddress), /Zero hashAdmin/);
+    await (await registry.setHashAdmin(hashAdmin.address)).wait();
+    assert.equal(await registry.verifyKeyAdmin(), verifyKeyAdmin.address);
+    for (const caller of [owner, verifyKeyAdmin]) {
       const denied = registry.connect(caller);
-      await assert.rejects(denied.storeCommittedRegressionInputHash(replacement), /Admin2 required/);
-      await assert.rejects(denied.storeCommittedDecisionTreeInputHash(tree), /Admin2 required/);
+      await assert.rejects(denied.storeCommittedRegressionInputHash(replacement), /HashAdmin required/);
+      await assert.rejects(denied.storeCommittedDecisionTreeInputHash(tree), /HashAdmin required/);
     }
     const writer = registry.connect(hashAdmin);
-    await assert.rejects(writer.storeRegressionKey(entries[0].key), /Admin required/);
+    await assert.rejects(writer.storeRegressionKey(entries[0].key), /VerifyKeyAdmin required/);
     const connect = action => action(writer);
     await assert.rejects(storeCommittedDecisionTreeInputHash(["0xab"], connect), /64 hexadecimal digits/);
     await storeCommittedDecisionTreeInputHash([tree], connect);
