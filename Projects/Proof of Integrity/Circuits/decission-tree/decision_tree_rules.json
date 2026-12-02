@@ -1,0 +1,391 @@
+[
+  {
+    "node_id": 0,
+    "type": "decision",
+    "feature_name": "numeric__loan_percent_income",
+    "threshold": 1.2738001942634583,
+    "left_child": 1,
+    "right_child": 26,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 1,
+    "type": "decision",
+    "feature_name": "numeric__person_income",
+    "threshold": -0.7272845804691315,
+    "left_child": 2,
+    "right_child": 11,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 2,
+    "type": "decision",
+    "feature_name": "numeric__loan_percent_income",
+    "threshold": -0.13635387644171715,
+    "left_child": 3,
+    "right_child": 10,
+    "comparison": "<=",
+    "predicted_class": 1
+  },
+  {
+    "node_id": 3,
+    "type": "decision",
+    "feature_name": "categorical__person_home_ownership_RENT",
+    "threshold": 0.5,
+    "left_child": 4,
+    "right_child": 7,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 4,
+    "type": "decision",
+    "feature_name": "categorical__person_home_ownership_MORTGAGE",
+    "threshold": 0.5,
+    "left_child": 5,
+    "right_child": 6,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 5,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 670
+  },
+  {
+    "node_id": 6,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 620
+  },
+  {
+    "node_id": 7,
+    "type": "decision",
+    "feature_name": "numeric__person_income",
+    "threshold": -0.8100544810295105,
+    "left_child": 8,
+    "right_child": 9,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 8,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 578
+  },
+  {
+    "node_id": 9,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 600
+  },
+  {
+    "node_id": 10,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 1,
+    "credit_score": 452
+  },
+  {
+    "node_id": 11,
+    "type": "decision",
+    "feature_name": "categorical__cb_person_default_on_file_Y",
+    "threshold": 0.5,
+    "left_child": 12,
+    "right_child": 19,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 12,
+    "type": "decision",
+    "feature_name": "numeric__person_income",
+    "threshold": -0.49291904270648956,
+    "left_child": 13,
+    "right_child": 16,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 13,
+    "type": "decision",
+    "feature_name": "categorical__loan_intent_HOMEIMPROVEMENT",
+    "threshold": 0.5,
+    "left_child": 14,
+    "right_child": 15,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 14,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 616
+  },
+  {
+    "node_id": 15,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 1,
+    "credit_score": 564
+  },
+  {
+    "node_id": 16,
+    "type": "decision",
+    "feature_name": "categorical__loan_intent_VENTURE",
+    "threshold": 0.5,
+    "left_child": 17,
+    "right_child": 18,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 17,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 637
+  },
+  {
+    "node_id": 18,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 668
+  },
+  {
+    "node_id": 19,
+    "type": "decision",
+    "feature_name": "categorical__person_home_ownership_OWN",
+    "threshold": 0.5,
+    "left_child": 20,
+    "right_child": 23,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 20,
+    "type": "decision",
+    "feature_name": "numeric__person_income",
+    "threshold": -0.4916863590478897,
+    "left_child": 21,
+    "right_child": 22,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 21,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 573
+  },
+  {
+    "node_id": 22,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 598
+  },
+  {
+    "node_id": 23,
+    "type": "decision",
+    "feature_name": "categorical__loan_intent_DEBTCONSOLIDATION",
+    "threshold": 0.5,
+    "left_child": 24,
+    "right_child": 25,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 24,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 677
+  },
+  {
+    "node_id": 25,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 618
+  },
+  {
+    "node_id": 26,
+    "type": "decision",
+    "feature_name": "categorical__person_home_ownership_RENT",
+    "threshold": 0.5,
+    "left_child": 27,
+    "right_child": 36,
+    "comparison": "<=",
+    "predicted_class": 1
+  },
+  {
+    "node_id": 27,
+    "type": "decision",
+    "feature_name": "numeric__person_income",
+    "threshold": -0.7287920713424683,
+    "left_child": 28,
+    "right_child": 29,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 28,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 1,
+    "credit_score": 500
+  },
+  {
+    "node_id": 29,
+    "type": "decision",
+    "feature_name": "categorical__person_home_ownership_OWN",
+    "threshold": 0.5,
+    "left_child": 30,
+    "right_child": 33,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 30,
+    "type": "decision",
+    "feature_name": "categorical__cb_person_default_on_file_Y",
+    "threshold": 0.5,
+    "left_child": 31,
+    "right_child": 32,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 31,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 614
+  },
+  {
+    "node_id": 32,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 585
+  },
+  {
+    "node_id": 33,
+    "type": "decision",
+    "feature_name": "categorical__loan_intent_MEDICAL",
+    "threshold": 0.5,
+    "left_child": 34,
+    "right_child": 35,
+    "comparison": "<=",
+    "predicted_class": 0
+  },
+  {
+    "node_id": 34,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 673
+  },
+  {
+    "node_id": 35,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 0,
+    "credit_score": 621
+  },
+  {
+    "node_id": 36,
+    "type": "leaf",
+    "feature_name": "LEAF",
+    "threshold": null,
+    "left_child": -1,
+    "right_child": -1,
+    "comparison": "<=",
+    "predicted_class": 1,
+    "credit_score": 398
+  }
+]

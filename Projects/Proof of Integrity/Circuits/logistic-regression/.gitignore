@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Circom compiled outputs
+*.r1cs
+*.wasm
+*.sym
+*_js/
+
+# Powers of Tau files (usually huge, download separately)
+*.ptau
+
+# Groth16 setup artifacts
+*.zkey
+*_0000.zkey
+*_final.zkey
+verification_key.json
+
+# Witness and Proof artifacts
+witness.wtns
+proof.json
+public.json
+
+# OS/Editor files
+.DS_Store
+.vscode/
+.idea/
