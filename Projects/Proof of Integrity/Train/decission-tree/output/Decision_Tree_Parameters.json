@@ -1,0 +1,817 @@
+{
+    "tree": {
+        "nodes": [
+            {
+                "node_id": 0,
+                "type": "decision",
+                "feature_name": "numeric__loan_percent_income",
+                "threshold": 1.2738001942634583,
+                "left_child": 1,
+                "right_child": 26,
+                "comparison": "<=",
+                "samples": 22910,
+                "class_counts": {
+                    "0": 17948,
+                    "1": 4962
+                },
+                "class_probabilities": {
+                    "0": 0.7834133566128328,
+                    "1": 0.21658664338716718
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 1,
+                "type": "decision",
+                "feature_name": "numeric__person_income",
+                "threshold": -0.7272845804691315,
+                "left_child": 2,
+                "right_child": 11,
+                "comparison": "<=",
+                "samples": 20252,
+                "class_counts": {
+                    "0": 17180,
+                    "1": 3072
+                },
+                "class_probabilities": {
+                    "0": 0.8483112778984792,
+                    "1": 0.15168872210152085
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 2,
+                "type": "decision",
+                "feature_name": "numeric__loan_percent_income",
+                "threshold": -0.13635387644171715,
+                "left_child": 3,
+                "right_child": 10,
+                "comparison": "<=",
+                "samples": 423,
+                "class_counts": {
+                    "0": 121,
+                    "1": 302
+                },
+                "class_probabilities": {
+                    "0": 0.2860520094562648,
+                    "1": 0.7139479905437353
+                },
+                "predicted_class": 1
+            },
+            {
+                "node_id": 3,
+                "type": "decision",
+                "feature_name": "categorical__person_home_ownership_RENT",
+                "threshold": 0.5,
+                "left_child": 4,
+                "right_child": 7,
+                "comparison": "<=",
+                "samples": 168,
+                "class_counts": {
+                    "0": 121,
+                    "1": 47
+                },
+                "class_probabilities": {
+                    "0": 0.7202380952380952,
+                    "1": 0.27976190476190477
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 4,
+                "type": "decision",
+                "feature_name": "categorical__person_home_ownership_MORTGAGE",
+                "threshold": 0.5,
+                "left_child": 5,
+                "right_child": 6,
+                "comparison": "<=",
+                "samples": 41,
+                "class_counts": {
+                    "0": 39,
+                    "1": 2
+                },
+                "class_probabilities": {
+                    "0": 0.9512195121951219,
+                    "1": 0.04878048780487805
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 5,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 27,
+                "class_counts": {
+                    "0": 27,
+                    "1": 0
+                },
+                "class_probabilities": {
+                    "0": 1.0,
+                    "1": 0.0
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.0,
+                "smoothed_default_probability": 0.03384166302924487,
+                "log_odds": -3.3516350532676547,
+                "credit_score": 670
+            },
+            {
+                "node_id": 6,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 14,
+                "class_counts": {
+                    "0": 12,
+                    "1": 2
+                },
+                "class_probabilities": {
+                    "0": 0.8571428571428571,
+                    "1": 0.14285714285714285
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.14285714285714285,
+                "smoothed_default_probability": 0.16225964299662296,
+                "log_odds": -1.6415104291902276,
+                "credit_score": 620
+            },
+            {
+                "node_id": 7,
+                "type": "decision",
+                "feature_name": "numeric__person_income",
+                "threshold": -0.8100544810295105,
+                "left_child": 8,
+                "right_child": 9,
+                "comparison": "<=",
+                "samples": 127,
+                "class_counts": {
+                    "0": 82,
+                    "1": 45
+                },
+                "class_probabilities": {
+                    "0": 0.6456692913385826,
+                    "1": 0.3543307086614173
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 8,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 46,
+                "class_counts": {
+                    "0": 24,
+                    "1": 22
+                },
+                "class_probabilities": {
+                    "0": 0.5217391304347826,
+                    "1": 0.4782608695652174
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.4782608695652174,
+                "smoothed_default_probability": 0.45260653366540854,
+                "log_odds": -0.19014469177526414,
+                "credit_score": 578
+            },
+            {
+                "node_id": 9,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 81,
+                "class_counts": {
+                    "0": 58,
+                    "1": 23
+                },
+                "class_probabilities": {
+                    "0": 0.7160493827160493,
+                    "1": 0.2839506172839506
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.2839506172839506,
+                "smoothed_default_probability": 0.2800341071736725,
+                "log_odds": -0.944292432728115,
+                "credit_score": 600
+            },
+            {
+                "node_id": 10,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 255,
+                "class_counts": {
+                    "0": 0,
+                    "1": 255
+                },
+                "class_probabilities": {
+                    "0": 0.0,
+                    "1": 1.0
+                },
+                "predicted_class": 1,
+                "raw_default_probability": 1.0,
+                "smoothed_default_probability": 0.9849343585266762,
+                "log_odds": 4.180158245812756,
+                "credit_score": 452
+            },
+            {
+                "node_id": 11,
+                "type": "decision",
+                "feature_name": "categorical__cb_person_default_on_file_Y",
+                "threshold": 0.5,
+                "left_child": 12,
+                "right_child": 19,
+                "comparison": "<=",
+                "samples": 19829,
+                "class_counts": {
+                    "0": 17059,
+                    "1": 2770
+                },
+                "class_probabilities": {
+                    "0": 0.8603056129910737,
+                    "1": 0.1396943870089263
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 12,
+                "type": "decision",
+                "feature_name": "numeric__person_income",
+                "threshold": -0.49291904270648956,
+                "left_child": 13,
+                "right_child": 16,
+                "comparison": "<=",
+                "samples": 16347,
+                "class_counts": {
+                    "0": 14642,
+                    "1": 1705
+                },
+                "class_probabilities": {
+                    "0": 0.8956995167308986,
+                    "1": 0.10430048326910137
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 13,
+                "type": "decision",
+                "feature_name": "categorical__loan_intent_HOMEIMPROVEMENT",
+                "threshold": 0.5,
+                "left_child": 14,
+                "right_child": 15,
+                "comparison": "<=",
+                "samples": 2121,
+                "class_counts": {
+                    "0": 1667,
+                    "1": 454
+                },
+                "class_probabilities": {
+                    "0": 0.785950023573786,
+                    "1": 0.21404997642621404
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 14,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 1956,
+                "class_counts": {
+                    "0": 1599,
+                    "1": 357
+                },
+                "class_probabilities": {
+                    "0": 0.8174846625766872,
+                    "1": 0.18251533742331288
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.18251533742331288,
+                "smoothed_default_probability": 0.18260220969757054,
+                "log_odds": -1.4988157984131796,
+                "credit_score": 616
+            },
+            {
+                "node_id": 15,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 165,
+                "class_counts": {
+                    "0": 68,
+                    "1": 97
+                },
+                "class_probabilities": {
+                    "0": 0.4121212121212121,
+                    "1": 0.5878787878787879
+                },
+                "predicted_class": 1,
+                "raw_default_probability": 0.5878787878787879,
+                "smoothed_default_probability": 0.5769584306878579,
+                "log_odds": 0.3102997732209063,
+                "credit_score": 564
+            },
+            {
+                "node_id": 16,
+                "type": "decision",
+                "feature_name": "categorical__loan_intent_VENTURE",
+                "threshold": 0.5,
+                "left_child": 17,
+                "right_child": 18,
+                "comparison": "<=",
+                "samples": 14226,
+                "class_counts": {
+                    "0": 12975,
+                    "1": 1251
+                },
+                "class_probabilities": {
+                    "0": 0.9120624209194432,
+                    "1": 0.08793757908055673
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 17,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 11730,
+                "class_counts": {
+                    "0": 10567,
+                    "1": 1163
+                },
+                "class_probabilities": {
+                    "0": 0.9008525149190111,
+                    "1": 0.09914748508098892
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.09914748508098892,
+                "smoothed_default_probability": 0.09919752306918925,
+                "log_odds": -2.206172962164309,
+                "credit_score": 637
+            },
+            {
+                "node_id": 18,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 2496,
+                "class_counts": {
+                    "0": 2408,
+                    "1": 88
+                },
+                "class_probabilities": {
+                    "0": 0.9647435897435898,
+                    "1": 0.035256410256410256
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.035256410256410256,
+                "smoothed_default_probability": 0.03561892571648774,
+                "log_odds": -3.2986094039242277,
+                "credit_score": 668
+            },
+            {
+                "node_id": 19,
+                "type": "decision",
+                "feature_name": "categorical__person_home_ownership_OWN",
+                "threshold": 0.5,
+                "left_child": 20,
+                "right_child": 23,
+                "comparison": "<=",
+                "samples": 3482,
+                "class_counts": {
+                    "0": 2417,
+                    "1": 1065
+                },
+                "class_probabilities": {
+                    "0": 0.6941412981045376,
+                    "1": 0.3058587018954624
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 20,
+                "type": "decision",
+                "feature_name": "numeric__person_income",
+                "threshold": -0.4916863590478897,
+                "left_child": 21,
+                "right_child": 22,
+                "comparison": "<=",
+                "samples": 3229,
+                "class_counts": {
+                    "0": 2173,
+                    "1": 1056
+                },
+                "class_probabilities": {
+                    "0": 0.672963765871787,
+                    "1": 0.3270362341282131
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 21,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 542,
+                "class_counts": {
+                    "0": 271,
+                    "1": 271
+                },
+                "class_probabilities": {
+                    "0": 0.5,
+                    "1": 0.5
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.5,
+                "smoothed_default_probability": 0.49740938430884063,
+                "log_odds": -0.010362555493450028,
+                "credit_score": 573
+            },
+            {
+                "node_id": 22,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 2687,
+                "class_counts": {
+                    "0": 1902,
+                    "1": 785
+                },
+                "class_probabilities": {
+                    "0": 0.7078526237439524,
+                    "1": 0.29214737625604764
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.29214737625604764,
+                "smoothed_default_probability": 0.29200703314150667,
+                "log_odds": -0.8856562717494252,
+                "credit_score": 598
+            },
+            {
+                "node_id": 23,
+                "type": "decision",
+                "feature_name": "categorical__loan_intent_DEBTCONSOLIDATION",
+                "threshold": 0.5,
+                "left_child": 24,
+                "right_child": 25,
+                "comparison": "<=",
+                "samples": 253,
+                "class_counts": {
+                    "0": 244,
+                    "1": 9
+                },
+                "class_probabilities": {
+                    "0": 0.9644268774703557,
+                    "1": 0.03557312252964427
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 24,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 229,
+                "class_counts": {
+                    "0": 224,
+                    "1": 5
+                },
+                "class_probabilities": {
+                    "0": 0.9781659388646288,
+                    "1": 0.021834061135371178
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.021834061135371178,
+                "smoothed_default_probability": 0.025995441098016395,
+                "log_odds": -3.623494803965876,
+                "credit_score": 677
+            },
+            {
+                "node_id": 25,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 24,
+                "class_counts": {
+                    "0": 20,
+                    "1": 4
+                },
+                "class_probabilities": {
+                    "0": 0.8333333333333334,
+                    "1": 0.16666666666666666
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.16666666666666666,
+                "smoothed_default_probability": 0.17527355920468402,
+                "log_odds": -1.5487037955722067,
+                "credit_score": 618
+            },
+            {
+                "node_id": 26,
+                "type": "decision",
+                "feature_name": "categorical__person_home_ownership_RENT",
+                "threshold": 0.5,
+                "left_child": 27,
+                "right_child": 36,
+                "comparison": "<=",
+                "samples": 2658,
+                "class_counts": {
+                    "0": 768,
+                    "1": 1890
+                },
+                "class_probabilities": {
+                    "0": 0.28893905191873587,
+                    "1": 0.7110609480812641
+                },
+                "predicted_class": 1
+            },
+            {
+                "node_id": 27,
+                "type": "decision",
+                "feature_name": "numeric__person_income",
+                "threshold": -0.7287920713424683,
+                "left_child": 28,
+                "right_child": 29,
+                "comparison": "<=",
+                "samples": 992,
+                "class_counts": {
+                    "0": 768,
+                    "1": 224
+                },
+                "class_probabilities": {
+                    "0": 0.7741935483870968,
+                    "1": 0.22580645161290322
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 28,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 48,
+                "class_counts": {
+                    "0": 0,
+                    "1": 48
+                },
+                "class_probabilities": {
+                    "0": 0.0,
+                    "1": 1.0
+                },
+                "predicted_class": 1,
+                "raw_default_probability": 1.0,
+                "smoothed_default_probability": 0.9260930795648271,
+                "log_odds": 2.528168277970729,
+                "credit_score": 500
+            },
+            {
+                "node_id": 29,
+                "type": "decision",
+                "feature_name": "categorical__person_home_ownership_OWN",
+                "threshold": 0.5,
+                "left_child": 30,
+                "right_child": 33,
+                "comparison": "<=",
+                "samples": 944,
+                "class_counts": {
+                    "0": 768,
+                    "1": 176
+                },
+                "class_probabilities": {
+                    "0": 0.8135593220338984,
+                    "1": 0.1864406779661017
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 30,
+                "type": "decision",
+                "feature_name": "categorical__cb_person_default_on_file_Y",
+                "threshold": 0.5,
+                "left_child": 31,
+                "right_child": 32,
+                "comparison": "<=",
+                "samples": 707,
+                "class_counts": {
+                    "0": 542,
+                    "1": 165
+                },
+                "class_probabilities": {
+                    "0": 0.7666195190947667,
+                    "1": 0.2333804809052334
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 31,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 577,
+                "class_counts": {
+                    "0": 465,
+                    "1": 112
+                },
+                "class_probabilities": {
+                    "0": 0.8058925476603119,
+                    "1": 0.19410745233968804
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.19410745233968804,
+                "smoothed_default_probability": 0.19430057253769045,
+                "log_odds": -1.4223044511263163,
+                "credit_score": 614
+            },
+            {
+                "node_id": 32,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 130,
+                "class_counts": {
+                    "0": 77,
+                    "1": 53
+                },
+                "class_probabilities": {
+                    "0": 0.5923076923076923,
+                    "1": 0.4076923076923077
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.4076923076923077,
+                "smoothed_default_probability": 0.4006143201254506,
+                "log_odds": -0.4029060945442502,
+                "credit_score": 585
+            },
+            {
+                "node_id": 33,
+                "type": "decision",
+                "feature_name": "categorical__loan_intent_MEDICAL",
+                "threshold": 0.5,
+                "left_child": 34,
+                "right_child": 35,
+                "comparison": "<=",
+                "samples": 237,
+                "class_counts": {
+                    "0": 226,
+                    "1": 11
+                },
+                "class_probabilities": {
+                    "0": 0.9535864978902954,
+                    "1": 0.046413502109704644
+                },
+                "predicted_class": 0
+            },
+            {
+                "node_id": 34,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 198,
+                "class_counts": {
+                    "0": 193,
+                    "1": 5
+                },
+                "class_probabilities": {
+                    "0": 0.9747474747474747,
+                    "1": 0.025252525252525252
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.025252525252525252,
+                "smoothed_default_probability": 0.029965188260767665,
+                "log_odds": -3.4772956426652786,
+                "credit_score": 673
+            },
+            {
+                "node_id": 35,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 39,
+                "class_counts": {
+                    "0": 33,
+                    "1": 6
+                },
+                "class_probabilities": {
+                    "0": 0.8461538461538461,
+                    "1": 0.15384615384615385
+                },
+                "predicted_class": 0,
+                "raw_default_probability": 0.15384615384615385,
+                "smoothed_default_probability": 0.1609757549303599,
+                "log_odds": -1.6509858404797861,
+                "credit_score": 621
+            },
+            {
+                "node_id": 36,
+                "type": "leaf",
+                "feature_name": "LEAF",
+                "threshold": null,
+                "left_child": -1,
+                "right_child": -1,
+                "comparison": "<=",
+                "samples": 1666,
+                "class_counts": {
+                    "0": 0,
+                    "1": 1666
+                },
+                "class_probabilities": {
+                    "0": 0.0,
+                    "1": 1.0
+                },
+                "predicted_class": 1,
+                "raw_default_probability": 1.0,
+                "smoothed_default_probability": 0.9976558547079208,
+                "log_odds": 6.053487527411009,
+                "credit_score": 398
+            }
+        ]
+    },
+    "score_parameters": {
+        "PDO": 20.0,
+        "BASE_SCORE": 610.0,
+        "BASE_PD": 0.21658664338716718,
+        "BASE_ODDS_BAD_GOOD": 0.27646534432805886,
+        "Factor": 28.85390081777927,
+        "Offset": 572.9034110243217,
+        "SCORE_MIN": 300,
+        "SCORE_MAX": 850
+    },
+    "score_categories": {
+        "SuperPrime": {
+            "min_score": 720,
+            "max_score": 850
+        },
+        "Prime": {
+            "min_score": 660,
+            "max_score": 719
+        },
+        "Near_Prime": {
+            "min_score": 620,
+            "max_score": 659
+        },
+        "Subprime": {
+            "min_score": 580,
+            "max_score": 619
+        },
+        "Deep_Subprime": {
+            "min_score": 300,
+            "max_score": 579
+        }
+    }
+}

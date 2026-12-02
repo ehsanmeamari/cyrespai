@@ -1,0 +1,55 @@
+{
+    "weights": {
+        "numeric__person_age": -0.055129487993612156,
+        "numeric__person_income": 0.008896691709732988,
+        "numeric__person_emp_length": -0.07406873014409429,
+        "numeric__loan_amnt": -0.3769204218538797,
+        "numeric__loan_percent_income": 1.1916681502738955,
+        "numeric__cb_person_cred_hist_length": 0.038243900029467585,
+        "categorical__person_home_ownership_MORTGAGE": -0.1562256558322073,
+        "categorical__person_home_ownership_OTHER": 0.30856051363171844,
+        "categorical__person_home_ownership_OWN": -1.6724133061786026,
+        "categorical__person_home_ownership_RENT": 0.6913838827022744,
+        "categorical__loan_intent_DEBTCONSOLIDATION": 0.24235024938108038,
+        "categorical__loan_intent_EDUCATION": -0.5446605488469071,
+        "categorical__loan_intent_HOMEIMPROVEMENT": 0.3758908312547182,
+        "categorical__loan_intent_MEDICAL": 0.07955328929426418,
+        "categorical__loan_intent_PERSONAL": -0.30142617881132794,
+        "categorical__loan_intent_VENTURE": -0.6804022079486898,
+        "categorical__cb_person_default_on_file_N": -0.9851842761084739,
+        "categorical__cb_person_default_on_file_Y": 0.15648971043152482
+    },
+    "bias": -0.9109311953589951,
+    "score_parameters": {
+        "PDO": 20.0,
+        "BASE_SCORE": 640.0,
+        "BASE_PD": 0.21658664338716718,
+        "BASE_ODDS": 0.27646534432805886,
+        "Factor": 28.85390081777927,
+        "Offset": 602.9034110243217,
+        "SCORE_MIN": 300,
+        "SCORE_MAX": 850
+    },
+    "score_categories": {
+        "SuperPrime": {
+            "min_score": 720,
+            "max_score": 850
+        },
+        "Prime": {
+            "min_score": 660,
+            "max_score": 719
+        },
+        "Near_Prime": {
+            "min_score": 620,
+            "max_score": 659
+        },
+        "Subprime": {
+            "min_score": 580,
+            "max_score": 619
+        },
+        "Deep_Subprime": {
+            "min_score": 300,
+            "max_score": 579
+        }
+    }
+}
